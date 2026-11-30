@@ -14,7 +14,7 @@ Hypothesis testing and bootstrapping on cardiovascular-disease studies
 
 ## Overview
 
-A statistical investigation of cardiovascular disease, one of the leading causes of death in the world. It was built as Project 2 for UC Berkeley's Data 8 (Foundations of Data Science), Fall 2021. The notebook uses four datasets: a century of US death rates, the Framingham Heart Study, the Nurses' Health Study, and a simulated diet study. With them it practices simulation-based inference: hypothesis tests, permutation (A/B) tests, bootstrap confidence intervals, and the multiple-testing problem.
+A statistical investigation of cardiovascular disease, one of the leading causes of death in the world. It was built as Project 2 for UC Berkeley's Data 8 (Foundations of Data Science). The notebook uses four datasets: a century of US death rates, the Framingham Heart Study, the Nurses' Health Study, and a simulated diet study. With them it practices simulation-based inference: hypothesis tests, permutation (A/B) tests, bootstrap confidence intervals, and the multiple-testing problem.
 
 ## Highlights
 
@@ -74,4 +74,4 @@ Python, Jupyter, `datascience`, NumPy, Matplotlib
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 8: Foundations of Data Science** (Fall 2021). The project skeleton, questions, datasets, and autograder tests were provided by the course staff. I wrote the solution code and the written answers.
+Built for **UC Berkeley Data 8: Foundations of Data Science**. The project skeleton, questions, datasets, and autograder tests were provided by the course staff. I wrote the solution code and the written answers.
